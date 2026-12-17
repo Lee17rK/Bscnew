@@ -1,0 +1,1169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bus Simulator: Coach Master MOD APK — MoDsWithK</title>
+  <meta property="og:title" content="Bus Simulator: Coach Master MOD APK — MoDsWithK" />
+  <meta property="og:description" content="Unlimited Money, Unlimited Golds & All Buses Unlocked." />
+  <meta property="og:image" content="https://play-lh.googleusercontent.com/Cy7m7Y7bg0-WGhfy5ONsJtQgIBnbs69TB6bbswRgvvb4HvQveqw-jZEY3-TQOBCGdPD5rW2-TU8FRQq5PmJKhw=w480-h960-rw" />
+  <link rel="icon" href="https://play-lh.googleusercontent.com/Cy7m7Y7bg0-WGhfy5ONsJtQgIBnbs69TB6bbswRgvvb4HvQveqw-jZEY3-TQOBCGdPD5rW2-TU8FRQq5PmJKhw=w480-h960-rw" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- OPTIONAL POPUNDER SLOT (Not recommended if SMARTLINK_ON_DOWNLOAD = true) -->
+  <!-- If you ever switch to Popunder, paste it here and set SMARTLINK_ON_DOWNLOAD = false below -->
+
+  <style>
+    :root {
+      --bg-top: #eef6ff;
+      --bg-bottom: #f8fafc;
+      --card: #ffffff;
+      --card-soft: #f1f5f9;
+      --text-main: #0f172a;
+      --text-muted: #526075;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --primary-light: #eff6ff;
+      --green: #10b981;
+      --green-dark: #059669;
+      --red: #ef4444;
+      --red-bg: #fef2f2;
+      --red-text: #dc2626;
+      --amber-bg: #fef3c7;
+      --amber-text: #b45309;
+      --blue-bg: #e0f2fe;
+      --blue-text: #0369a1;
+      --mint-bg: #d1fae5;
+      --mint-text: #047857;
+      --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 14px 36px rgba(37, 99, 235, 0.09);
+      --radius-lg: 24px;
+      --radius-md: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 45%, #ffffff 100%);
+      color: var(--text-main);
+      min-height: 100vh;
+      line-height: 1.55;
+      padding-bottom: 48px;
+    }
+
+    /* Top Navigation */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(255, 255, 255, 0.86);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.85);
+    }
+
+    .topbar-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-main);
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-dot {
+      width: 34px;
+      height: 34px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #2563eb, #0ea5e9);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.95rem;
+      box-shadow: 0 6px 16px rgba(37, 99, 235, 0.28);
+    }
+
+    .safe-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--mint-bg);
+      color: var(--mint-text);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 720px;
+      margin: 22px auto 0;
+      padding: 0 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    /* Card Base */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Hero App Card */
+    .hero-card {
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .app-icon-wrap {
+      width: 88px;
+      height: 88px;
+      flex-shrink: 0;
+      border-radius: 22px;
+      overflow: hidden;
+      background: linear-gradient(135deg, #1d4ed8, #0ea5e9);
+      box-shadow: 0 12px 24px rgba(37, 99, 235, 0.24);
+      display: grid;
+      place-items: center;
+      position: relative;
+      border: 1px solid rgba(15, 23, 42, 0.06);
+    }
+
+    .app-icon-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .icon-fallback {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      gap: 4px;
+      padding: 8px;
+      text-align: center;
+    }
+
+    .icon-fallback span {
+      font-size: 0.62rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      opacity: 0.95;
+    }
+
+    .hero-info h1 {
+      font-size: clamp(1.26rem, 4vw, 1.65rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      color: var(--text-main);
+    }
+
+    .developer {
+      font-size: 0.88rem;
+      color: var(--primary);
+      font-weight: 600;
+      margin-top: 4px;
+    }
+
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 10px;
+    }
+
+    .badge {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--primary-light);
+      color: var(--primary);
+    }
+
+    .badge.mod {
+      background: var(--amber-bg);
+      color: var(--amber-text);
+    }
+
+    /* Quick Stats Bar */
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+
+    .stat-box {
+      background: var(--card-soft);
+      border-radius: 14px;
+      padding: 10px 8px;
+      text-align: center;
+    }
+
+    .stat-val {
+      font-size: 0.93rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .stat-lbl {
+      font-size: 0.73rem;
+      color: var(--text-muted);
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    /* Download Actions */
+    .cta-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .btn {
+      width: 100%;
+      border: none;
+      border-radius: 16px;
+      padding: 15px 20px;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      text-decoration: none;
+      transition: transform 0.16s ease, box-shadow 0.2s ease, background 0.2s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-download {
+      background: linear-gradient(135deg, var(--green), var(--green-dark));
+      color: #ffffff;
+      box-shadow: 0 10px 24px rgba(16, 185, 129, 0.32);
+    }
+
+    .btn-download:hover {
+      box-shadow: 0 14px 28px rgba(16, 185, 129, 0.4);
+    }
+
+    .btn-download.ready {
+      background: linear-gradient(135deg, #2563eb, #0ea5e9);
+      box-shadow: 0 10px 24px rgba(37, 99, 235, 0.32);
+    }
+
+    .btn-tutorial {
+      background: var(--red-bg);
+      color: var(--red-text);
+      border: 1.5px solid #fecaca;
+      font-size: 0.94rem;
+      padding: 13px 16px;
+    }
+
+    .btn-tutorial:hover {
+      background: #fee2e2;
+    }
+
+    .secondary-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 10px;
+    }
+
+    .btn-playstore {
+      background: #ffffff;
+      color: var(--text-main);
+      border: 1.5px solid var(--border);
+      font-size: 0.92rem;
+      padding: 13px 16px;
+    }
+
+    .btn-playstore:hover {
+      background: #f8fafc;
+      border-color: #cbd5e1;
+    }
+
+    .btn-share {
+      background: var(--card-soft);
+      color: var(--text-main);
+      border: 1.5px solid transparent;
+      padding: 13px 16px;
+      font-size: 0.92rem;
+    }
+
+    .btn-share:hover {
+      background: #e2e8f0;
+    }
+
+    .progress-bar {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 4px;
+      width: 0%;
+      background: rgba(255, 255, 255, 0.8);
+      transition: width 0.25s linear;
+    }
+
+    .download-hint {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .backup-link {
+      color: var(--primary);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .backup-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Native 2:1 Ad Card */
+    .native-ad-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 14px 16px 16px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+
+    .ad-label-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    .ad-tag {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #64748b;
+      background: #f1f5f9;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .ad-note {
+      font-size: 0.72rem;
+      color: #94a3b8;
+    }
+
+    .native-ad-inner {
+      width: 100%;
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    /* Section Headings */
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: 1.08rem;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .mini-yt-btn {
+      border: none;
+      background: var(--red-bg);
+      color: var(--red-text);
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .mini-yt-btn:hover {
+      background: #fee2e2;
+    }
+
+    /* Mod Features Grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .feature-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-2px);
+      border-color: #bfdbfe;
+    }
+
+    .feature-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+    }
+
+    .fi-money { background: var(--mint-bg); color: var(--mint-text); }
+    .fi-gold  { background: var(--amber-bg); color: var(--amber-text); }
+    .fi-bus   { background: var(--blue-bg); color: var(--blue-text); }
+
+    .feature-card h3 {
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .feature-card p {
+      font-size: 0.81rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    /* Install Steps */
+    .steps {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .step-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      background: #f8fafc;
+      border-radius: 14px;
+      padding: 13px 14px;
+    }
+
+    .step-num {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .step-item strong {
+      display: block;
+      font-size: 0.92rem;
+      margin-bottom: 2px;
+    }
+
+    .step-item span {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+    }
+
+    /* Friendly Smartlink Promo Card */
+    .smart-promo-card {
+      background: linear-gradient(135deg, #eff6ff 0%, #f0fdf4 100%);
+      border: 1px solid #bfdbfe;
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-decoration: none;
+      color: var(--text-main);
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.16s ease, box-shadow 0.2s ease;
+    }
+
+    .smart-promo-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .smart-promo-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .smart-promo-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #2563eb, #10b981);
+      color: #ffffff;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .smart-promo-text h3 {
+      font-size: 0.96rem;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+
+    .smart-promo-text p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .smart-promo-cta {
+      flex-shrink: 0;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 9px 14px;
+      border-radius: 12px;
+      white-space: nowrap;
+    }
+
+    /* YouTube Video Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 60;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 640px;
+      background: #ffffff;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.35);
+      animation: popIn 0.18s ease-out;
+    }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-header h3 {
+      font-size: 0.98rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .modal-close {
+      width: 34px;
+      height: 34px;
+      border: none;
+      border-radius: 10px;
+      background: var(--card-soft);
+      color: var(--text-main);
+      font-size: 1.25rem;
+      line-height: 1;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+    }
+
+    .video-frame-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000000;
+    }
+
+    .video-frame-wrap iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .modal-footer {
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: #f8fafc;
+      flex-wrap: wrap;
+    }
+
+    .modal-footer span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .yt-direct-link {
+      text-decoration: none;
+      background: var(--red);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 6px;
+      padding: 6px 12px;
+    }
+
+    footer strong {
+      color: var(--text-main);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 22px;
+      transform: translateX(-50%) translateY(90px);
+      background: #0f172a;
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.28);
+      transition: transform 0.25s ease;
+      z-index: 70;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .hero-top {
+        align-items: flex-start;
+      }
+      .app-icon-wrap {
+        width: 76px;
+        height: 76px;
+        border-radius: 20px;
+      }
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+      .feature-card {
+        flex-direction: row;
+        align-items: center;
+        gap: 14px;
+      }
+      .feature-icon {
+        flex-shrink: 0;
+      }
+      .card, .native-ad-card {
+        padding: 18px;
+        border-radius: 20px;
+      }
+      .smart-promo-card {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 16px;
+      }
+      .smart-promo-cta {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#">
+        <span class="brand-dot">MK</span>
+        <span>MoDsWithK</span>
+      </a>
+      <span class="safe-pill">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        Verified Link
+      </span>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- Hero App Card -->
+    <section class="card hero-card">
+      <div class="hero-top">
+        <div class="app-icon-wrap" id="iconContainer">
+          <img
+            id="appIconImg"
+            src="https://play-lh.googleusercontent.com/Cy7m7Y7bg0-WGhfy5ONsJtQgIBnbs69TB6bbswRgvvb4HvQveqw-jZEY3-TQOBCGdPD5rW2-TU8FRQq5PmJKhw=w480-h960-rw"
+            alt="Bus Simulator: Coach Master App Icon"
+            referrerpolicy="no-referrer"
+            onerror="this.style.display='none'; document.getElementById('iconFallback').style.display='flex';"
+          />
+          <div class="icon-fallback" id="iconFallback" style="display: none;">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 6v6"/><path d="M16 6v6"/><path d="M2 12h20"/>
+              <path d="M7 18h10"/><rect width="18" height="14" x="3" y="4" rx="3"/>
+              <circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>
+            </svg>
+            <span>Coach</span>
+          </div>
+        </div>
+
+        <div class="hero-info">
+          <h1>Bus Simulator: Coach Master</h1>
+          <div class="developer">Last Gear Games • Simulation</div>
+          <div class="badges">
+            <span class="badge mod">MOD APK</span>
+            <span class="badge">Android 8.0+</span>
+            <span class="badge">Direct APK</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Info Pills -->
+      <div class="stats-row">
+        <div class="stat-box">
+          <div class="stat-val">Free</div>
+          <div class="stat-lbl">Mod APK</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">All Buses</div>
+          <div class="stat-lbl">Unlocked</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">Gofile</div>
+          <div class="stat-lbl">Fast Server</div>
+        </div>
+      </div>
+
+      <!-- Download, Tutorial & Play Store Actions -->
+      <div class="cta-group">
+        <button type="button" class="btn btn-download" id="prepareBtn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+          <span id="prepareText">Download Mod APK</span>
+          <span class="progress-bar" id="progressBar"></span>
+        </button>
+
+        <a
+          id="finalDownloadLink"
+          class="btn btn-download ready"
+          href="https://store-eu-par-22.gofile.io/download/web/b269f72a-2024-40c0-b715-f2768900708c/MoDsWithK_BSC.apk"
+          download="MoDsWithK_BSC.apk"
+          target="_blank"
+          rel="noopener noreferrer"
+          style="display: none;"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+          <span>Download MoDsWithK_BSC.apk</span>
+        </a>
+
+        <button type="button" class="btn btn-tutorial" data-open-tutorial>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          Watch Install Tutorial Video
+        </button>
+
+        <div class="secondary-row">
+          <a
+            class="btn btn-playstore"
+            href="https://play.google.com/store/apps/details?id=game.lastgear.bussimulatorcoach"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M3.609 1.814 13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893 2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198 2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.206 12l2.492-2.491zM5.864 2.658 16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg>
+            Official Google Play Store
+          </a>
+
+          <button type="button" class="btn btn-share" id="shareBtn" aria-label="Share page">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>
+            Share
+          </button>
+        </div>
+
+        <p class="download-hint" id="downloadHint">File: MoDsWithK_BSC.apk • Fast Gofile server</p>
+      </div>
+    </section>
+
+    <!-- AD #1: Adsterra Native Banner (2:1) -->
+    <aside class="native-ad-card" aria-label="Sponsored recommendations">
+      <div class="ad-label-row">
+        <span class="ad-tag">Recommended</span>
+        <span class="ad-note">Sponsored • Keeps mods free</span>
+      </div>
+      <div class="native-ad-inner">
+        <script async fetchpriority="high" data-cfasync="false" src="https://bellnewyork.org/21/06f3337a3592efcd2262de17211fcd2a"></script>
+        <div id="container-06f3337a3592efcd2262de17211fcd2a"></div>
+      </div>
+    </aside>
+
+    <!-- Mod Features -->
+    <section class="card">
+      <div class="section-head">
+        <h2 class="section-title">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          Mod Features Included
+        </h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon fi-money">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg>
+          </div>
+          <div>
+            <h3>Unlimited Money</h3>
+            <p>Upgrade your fleet, customize coaches, and expand your company freely.</p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon fi-gold">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M9.5 9.5c.7-.7 1.6-1 2.5-1 1.7 0 3 1 3 2.5S13.7 13.5 12 13.5s-3 1-3 2.5c0 1.4 1.3 2.5 3 2.5.9 0 1.8-.3 2.5-1"/><path d="M12 6v2m0 8v2"/></svg>
+          </div>
+          <div>
+            <h3>Unlimited Golds</h3>
+            <p>Unlock premium items, extras, and fast-track upgrades with no waiting.</p>
+          </div>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon fi-bus">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6v6"/><path d="M16 6v6"/><path d="M2 12h20"/><rect width="18" height="14" x="3" y="4" rx="3"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+          </div>
+          <div>
+            <h3>All Buses Unlocked</h3>
+            <p>Drive every coach bus right from the start without grinding levels.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Friendly Install Guide -->
+    <section class="card">
+      <div class="section-head">
+        <h2 class="section-title">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+          How to Install
+        </h2>
+        <button type="button" class="mini-yt-btn" data-open-tutorial>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          Video Guide
+        </button>
+      </div>
+
+      <div class="steps">
+        <div class="step-item">
+          <div class="step-num">1</div>
+          <div>
+            <strong>Download the Mod APK</strong>
+            <span>Tap the green button above to unlock and download MoDsWithK_BSC.apk.</span>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">2</div>
+          <div>
+            <strong>Allow App Installation</strong>
+            <span>If prompted by Android, enable "Install unknown apps" for your browser or file manager.</span>
+          </div>
+        </div>
+        <div class="step-item">
+          <div class="step-num">3</div>
+          <div>
+            <strong>Install &amp; Enjoy</strong>
+            <span>Open MoDsWithK_BSC.apk, tap Install, and enjoy Bus Simulator: Coach Master unlocked.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AD #2: Friendly Smartlink Promo Card (ID: 32792504) -->
+    <a
+      class="smart-promo-card"
+      href="https://asiafilm.org/4/5dd4e992fcf950b92116141bac5045ec"
+      target="_blank"
+      rel="noopener noreferrer sponsored"
+    >
+      <div class="smart-promo-left">
+        <div class="smart-promo-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 10.7l-4.5 3.6 1.4 5.9L12 17.1l-4.9 3.1 1.4-5.9L4 10.7l6.1-1.9L12 3z"/></svg>
+        </div>
+        <div class="smart-promo-text">
+          <h3>Explore Trending Apps &amp; Partner Offers</h3>
+          <p>Sponsored picks • Optional tap to support MoDsWithK</p>
+        </div>
+      </div>
+      <span class="smart-promo-cta">Check Out →</span>
+    </a>
+
+    <footer>
+      Shared by <strong>MoDsWithK</strong> • Bus Simulator: Coach Master Mod Page
+    </footer>
+  </main>
+
+  <!-- YouTube Tutorial Modal -->
+  <div class="modal-backdrop" id="tutorialModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modalTitle">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="#ef4444"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+          Installation Tutorial
+        </h3>
+        <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close video">&times;</button>
+      </div>
+      <div class="video-frame-wrap">
+        <iframe
+          id="tutorialIframe"
+          src=""
+          title="Bus Simulator: Coach Master Installation Tutorial"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <div class="modal-footer">
+        <span>Video not playing inside popup?</span>
+        <a
+          class="yt-direct-link"
+          href="https://youtu.be/sy7G4D8c54Q"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Open in YouTube ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Link copied to clipboard!</div>
+
+  <script>
+    // =================================================================
+    // EASY CONFIG
+    // =================================================================
+    // 1) Mod APK Download Links
+    const MOD_APK_URL = "https://store-eu-par-22.gofile.io/download/web/b269f72a-2024-40c0-b715-f2768900708c/MoDsWithK_BSC.apk";
+    const BACKUP_GOFILE_PAGE_URL = "https://gofile.io/d/3u9Yvve6";
+
+    // 2) YouTube Tutorial Video ID (from https://youtu.be/sy7G4D8c54Q)
+    const YOUTUBE_VIDEO_ID = "sy7G4D8c54Q";
+
+    // 3) Adsterra Smartlink (ID: 32792504) — 1x per session on first Download tap
+    // Set to false if you prefer using a Popunder or only the Native Banner + bottom promo card.
+    const SMARTLINK_ON_DOWNLOAD = true;
+    const SMARTLINK_URL = "https://asiafilm.org/4/5dd4e992fcf950b92116141bac5045ec";
+
+    // Apply configured download URL
+    const finalDownloadLink = document.getElementById("finalDownloadLink");
+    finalDownloadLink.href = MOD_APK_URL;
+
+    // YouTube Tutorial Modal
+    const tutorialModal = document.getElementById("tutorialModal");
+    const tutorialIframe = document.getElementById("tutorialIframe");
+    const closeModalBtn = document.getElementById("closeModalBtn");
+
+    function openTutorial() {
+      tutorialIframe.src = `https://www.youtube.com/embed/${YOUTUBE_VIDEO_ID}?autoplay=1&rel=0`;
+      tutorialModal.classList.add("open");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeTutorial() {
+      tutorialModal.classList.remove("open");
+      tutorialIframe.src = ""; // Stops video playback immediately
+      document.body.style.overflow = "";
+    }
+
+    document.querySelectorAll("[data-open-tutorial]").forEach((btn) => {
+      btn.addEventListener("click", openTutorial);
+    });
+
+    closeModalBtn.addEventListener("click", closeTutorial);
+    tutorialModal.addEventListener("click", (e) => {
+      if (e.target === tutorialModal) closeTutorial();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && tutorialModal.classList.contains("open")) {
+        closeTutorial();
+      }
+    });
+
+    // Download preparation + polite 1x/session Smartlink
+    const prepareBtn = document.getElementById("prepareBtn");
+    const prepareText = document.getElementById("prepareText");
+    const progressBar = document.getElementById("progressBar");
+    const downloadHint = document.getElementById("downloadHint");
+
+    let preparing = false;
+
+    prepareBtn.addEventListener("click", () => {
+      if (preparing) return;
+      preparing = true;
+
+      if (SMARTLINK_ON_DOWNLOAD && SMARTLINK_URL) {
+        try {
+          if (!sessionStorage.getItem("mk_smartlink_32792504")) {
+            sessionStorage.setItem("mk_smartlink_32792504", "1");
+            window.open(SMARTLINK_URL, "_blank", "noopener,noreferrer");
+          }
+        } catch (e) {
+          // Ignore storage restrictions
+        }
+      }
+
+      let seconds = 3;
+      prepareText.textContent = `Preparing link (${seconds}s)...`;
+      progressBar.style.width = "33%";
+
+      const timer = setInterval(() => {
+        seconds -= 1;
+        if (seconds > 0) {
+          prepareText.textContent = `Preparing link (${seconds}s)...`;
+          progressBar.style.width = `${((3 - seconds) / 3) * 100}%`;
+        } else {
+          clearInterval(timer);
+          progressBar.style.width = "100%";
+          setTimeout(() => {
+            prepareBtn.style.display = "none";
+            finalDownloadLink.style.display = "inline-flex";
+            downloadHint.innerHTML =
+              `Download ready! Not starting? <a class="backup-link" href="${BACKUP_GOFILE_PAGE_URL}" target="_blank" rel="noopener noreferrer">Open Gofile page</a>`;
+          }, 220);
+        }
+      }, 1000);
+    });
+
+    // Share Button
+    const shareBtn = document.getElementById("shareBtn");
+    const toast = document.getElementById("toast");
+
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 2400);
+    }
+
+    shareBtn.addEventListener("click", async () => {
+      const shareData = {
+        title: "Bus Simulator: Coach Master MOD APK — MoDsWithK",
+        text: "Bus Simulator: Coach Master MOD APK (Unlimited Money, Golds & All Buses)",
+        url: window.location.href
+      };
+
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+          return;
+        } catch (err) {
+          // User canceled share sheet
+        }
+      }
+
+      if (navigator.clipboard) {
+        await navigator.clipboard.writeText(window.location.href);
+        showToast("Page link copied!");
+      } else {
+        showToast("Copy the URL from your browser bar.");
+      }
+    });
+  </script>
+</body>
+</html>
